@@ -1,6 +1,6 @@
 # robots.txt — belizeseoagency.com
 # Operated by Eye To Ad Media | www.eyetoad.com
-# Bilingual site (English primary, Spanish). We welcome AI crawlers.
+# English-language site. We welcome AI crawlers.
 
 User-agent: *
 Allow: /

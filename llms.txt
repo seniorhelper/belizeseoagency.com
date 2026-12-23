@@ -1,15 +1,19 @@
 # Belize SEO Agency
 
-> Belize SEO Agency (belizeseoagency.com) helps Belize businesses (hotels, restaurants, dive shops, tour operators, real estate and service businesses) get found on Google and in AI search, with SEO, AI search optimization, web design and marketing. Bilingual (English and Spanish via an on-page toggle).
+> Belize SEO Agency (belizeseoagency.com) helps Belize businesses (hotels, restaurants, dive shops, tour operators, real estate and service businesses) get found on Google and in AI search, with SEO, AI search optimization, web design and marketing. The site is in English.
 
 ## Pages
 - [Home](https://belizeseoagency.com/): services, a customers-per-week calculator, NFC review and booking funnels, FAQ and a lead form
-- [Belize tourism SEO](https://belizeseoagency.com/belize-tourism-seo/): SEO and AI search for resorts, dive shops, tour operators and restaurants, with 2025-2026 Belize Tourism Board arrivals data and OTA commission context
+- [Belize tourism SEO](https://belizeseoagency.com/belize-tourism-seo/): the country-wide picture for hotels, resorts, rentals and restaurants, with 2025 and 2026 Belize Tourism Board arrivals data and OTA commission context
 - [AI search for Belize tourism businesses](https://belizeseoagency.com/blog/ai-search-belize-tourism-businesses/): AI Mode, ChatGPT and WhatsApp agents for Belize hotels, tours and restaurants, with Pew and Phocuswright data
 - [Marketing Belize real estate to North American buyers](https://belizeseoagency.com/blog/market-belize-real-estate-north-american-buyers/): search, AI answers, trust content and fast replies for agents and developers, with Global Property Guide data
+- [Dive shop and tour operator marketing](https://belizeseoagency.com/dive-shop-tour-operator-marketing-belize/): trip pages, park fees, licenses, cruise-day timing and a month-by-month plan with 2026 arrivals
+- [Google Maps for Belize businesses](https://belizeseoagency.com/google-maps-for-belize-businesses/): pins without street numbers, categories, seasonal hours and reviews
 - [How much does web design cost in Belize?](https://belizeseoagency.com/web-design-cost-belize/): published 2026 prices from six Belize studios, monthly plans, .bz domain cost, GST and the BZ$2 = US$1 peg
 
 ## Key facts
 - Digital marketing by Eye To Ad Media, headquartered in Denver, Colorado, in business since 2012 and growing businesses worldwide
 - No ranking guarantees; clients own their domain, website, Google Business Profile and ad accounts
 - Contact: 1-800-481-8638 (toll-free), WhatsApp +1 720-249-6588, or the form at https://belizeseoagency.com/
+- Paid advertising for Belize businesses is covered by https://belizeadvertising.com/
+- Privacy: https://belizeseoagency.com/privacy/
