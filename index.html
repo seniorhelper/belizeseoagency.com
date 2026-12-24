@@ -55,7 +55,7 @@
   --sunset:#ffb24c;
   --ink:#06222b;
   --ink-soft:#2c5560;
-  --ink-faint:#5b818c;
+  --ink-faint:#547782;
   --white:#ffffff;
   --paper:#f3fbfb;
   --line:rgba(15,163,177,0.16);
@@ -88,7 +88,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(243,251,251,.9);backdro
 .brand{display:flex;align-items:center;gap:11px;font-family:var(--disp);font-weight:700;font-size:1.18rem;color:var(--ink)}
 .brand .mark{width:36px;height:36px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,var(--shallow),var(--sea) 55%,var(--deep));position:relative;box-shadow:0 0 16px rgba(15,163,177,.45)}
 .brand .mark::after{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--abyss)}
-.brand b{color:var(--sea)}
+.brand b{color:#0b7580}
 .navlinks{display:flex;gap:24px;align-items:center}
 .navlinks a{font-size:.92rem;color:var(--ink-soft);font-weight:600;transition:.2s;position:relative}
 .navlinks a:hover{color:var(--ocean)}
@@ -161,11 +161,11 @@ header{position:sticky;top:0;z-index:100;background:rgba(243,251,251,.9);backdro
 .section{max-width:var(--maxw);margin:0 auto;padding:78px 22px}
 .section-head{max-width:760px;margin-bottom:46px}
 .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
-.kicker{font-family:var(--mono);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sea);margin-bottom:13px;display:flex;align-items:center;gap:8px}
+.kicker{font-family:var(--mono);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#0b7580;margin-bottom:13px;display:flex;align-items:center;gap:8px}
 .section-head.center .kicker{justify-content:center}
 .kicker::before{content:"";width:26px;height:2px;background:var(--coral)}
 h2{font-size:clamp(1.9rem,3.8vw,2.8rem);font-weight:700;line-height:1.1;letter-spacing:-.01em;color:var(--ink);margin-bottom:16px}
-h2 em{font-style:italic;color:var(--sea)}
+h2 em{font-style:italic;color:#0b7580}
 .lead{font-size:1.1rem;color:var(--ink-soft)}
 h3{font-size:1.32rem;font-weight:600;color:var(--ink);margin-bottom:10px}
 .prose{max-width:780px}
@@ -194,7 +194,7 @@ h3{font-size:1.32rem;font-weight:600;color:var(--ink);margin-bottom:10px}
 .svc .ic{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;background:linear-gradient(135deg,var(--foam),#d4f3ee);margin-bottom:18px}
 .svc h3{font-size:1.24rem}
 .svc p{font-size:.93rem;color:var(--ink-soft);margin:0}
-.svc .tag{position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);background:rgba(255,107,93,.1);padding:3px 9px;border-radius:20px}
+.svc .tag{position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b93a2c;background:rgba(255,107,93,.1);padding:3px 9px;border-radius:20px}
 
 /* funnel calc */
 .calc{background:var(--white);border:1px solid var(--line-2);border-radius:22px;padding:40px;box-shadow:var(--shadow)}
@@ -302,7 +302,7 @@ footer{background:var(--abyss);color:rgba(255,255,255,.66);padding:56px 22px 26p
 .portfolio-strip .plinks{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .portfolio-strip .plinks a{font-size:.82rem;color:var(--shallow);border:1px solid rgba(95,224,212,.25);padding:6px 13px;border-radius:20px;transition:.2s}
 .portfolio-strip .plinks a:hover{background:rgba(95,224,212,.12)}
-.foot-bottom{max-width:var(--maxw);margin:0 auto;border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.82rem;color:rgba(255,255,255,.45)}
+.foot-bottom{max-width:var(--maxw);margin:0 auto;border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.82rem;color:rgba(255,255,255,.55)}
 .foot-bottom a{color:var(--shallow);font-weight:600}
 .powered a{color:var(--sand-deep);font-weight:700}
 .foot-legal{display:flex;gap:16px;font-family:var(--mono);font-size:.74rem}
@@ -390,7 +390,14 @@ footer{background:var(--abyss);color:rgba(255,255,255,.66);padding:56px 22px 26p
 @media(max-width:680px){.guide-grid{grid-template-columns:1fr}.hero-cta .btn{flex:1 1 100%}}
 </style>
 <style>#navlinks.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:18px 22px;border-bottom:1px solid var(--line);gap:8px}details.faq-item>summary{list-style:none}details.faq-item>summary::-webkit-details-marker{display:none}details.faq-item[open] .faq-ic{transform:rotate(45deg)}details.faq-item .inner{padding:15px 24px 20px;color:var(--ink-soft);font-size:.95rem;border-top:1px solid var(--line)}</style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+<noscript><style>.reveal{opacity:1;transform:none}.finalcta h2 em,.hero h2 em{color:var(--shallow)}.finalcta .kicker{color:var(--shallow)}
+</style></noscript>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<style>.fig figcaption a,figcaption a{text-decoration:underline}</style>
 </head>
 <body>
 
@@ -480,7 +487,7 @@ footer{background:var(--abyss);color:rgba(255,255,255,.66);padding:56px 22px 26p
         <button type="submit" class="btn btn-coral lead-submit btn-lg" id="leadSubmit">🚀 Get My Customer Plan</button>
         <p data-lead-err hidden role="alert" style="margin:10px 0 0;padding:10px;border-radius:8px;background:rgba(229,75,60,.1);color:#b3372b;font-weight:600;font-size:.88rem;text-align:center"></p>
         <div class="lead-fine">Free, no obligation. Or message us on <a href='https://wa.me/17202496588' target='_blank' rel='noopener'>WhatsApp +1 720-249-6588</a>.</div>
-      </form>
+      <p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
     </div>
   </div>
 
@@ -840,6 +847,7 @@ footer{background:var(--abyss);color:rgba(255,255,255,.66);padding:56px 22px 26p
       <a href="/privacy/">Privacy</a>
     </span>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <div class="et-heart"><span class="et-h" aria-hidden="true">&#10084;</span><a href="https://eyetoad.com/" target="_blank" rel="noopener">Need a website?</a></div>

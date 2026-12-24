@@ -127,3 +127,5 @@ td:nth-child(3){font-weight:400;min-width:0}
 .chk{list-style:none;padding:0}.chk li{padding-left:28px;position:relative}.chk li::before{content:"\2713";position:absolute;left:4px;color:#0a6e8a;font-weight:800}
 @media (max-width:600px){td:nth-child(3){color:var(--ink);font-size:15px}}
 .hnav a{white-space:nowrap}@media (min-width:821px) and (max-width:1080px){.hnav{gap:13px}.hnav a{font-size:13.5px}.hnav a:nth-child(1),.hnav a:nth-child(5){display:none}.logo{font-size:17px}}
+
+.fig figcaption a{text-decoration:underline}
